@@ -57,11 +57,11 @@
 
 <br/><br/>
 
-<!-- github-profile-trophy 서비스가 현재 중단 상태라 임시 비활성화. 복구되면 아래 주석을 해제하세요. (2026-12-08 재확인: 402는 풀렸으나 HTTP 504 FUNCTION_INVOCATION_TIMEOUT으로 여전히 이미지가 나오지 않음)
+<!-- github-profile-trophy 서비스가 현재 중단 상태(HTTP 402)라 임시 비활성화. 복구되면 아래 주석을 해제하세요. (2026-12-11 재확인: 12-08의 504에서 다시 402 DEPLOYMENT_DISABLED로 돌아감)
 [![trophy](https://github-profile-trophy.vercel.app/?username=MoonJaeGyeong&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=10)](https://github.com/ryo-ma/github-profile-trophy)
 -->
 
-<!-- github-readme-activity-graph 서비스가 현재 중단 상태(HTTP 402)라 임시 비활성화. 복구되면 아래 주석을 해제하세요. (2026-12-08 확인: 다시 402 DEPLOYMENT_DISABLED)
+<!-- github-readme-activity-graph 서비스가 현재 중단 상태(HTTP 402)라 임시 비활성화. 복구되면 아래 주석을 해제하세요. (2026-12-11 재확인: 여전히 402 DEPLOYMENT_DISABLED)
 [![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=MoonJaeGyeong&theme=tokyo-night&hide_border=true&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
 -->
 
